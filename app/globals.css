@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fbfaf7;
+  --foreground: #1b2a3a;
+  --accent: #2f5233;
+  --muted: #6b6b6b;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.input {
+  width: 100%;
+  border: 1px solid #d8d4c9;
+  border-radius: 6px;
+  padding: 0.65rem 0.85rem;
+  font-size: 0.95rem;
+  background: #ffffff;
+  color: #1b2a3a;
+}
+
+.input:focus {
+  outline: 2px solid #1b2a3a;
+  outline-offset: 1px;
+  border-color: #1b2a3a;
+}
+
+.input::placeholder {
+  color: #9a9a9a;
+}
